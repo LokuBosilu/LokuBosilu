@@ -22,7 +22,7 @@ I'm **Bosilu N. Jayasuriya**, a Computer Science student and an AI & Software De
 
 I'm driven by a long-term ambition to **build my own company**. I enjoy taking on challenging ideas, learning the skills I need along the way, and turning what initially seems difficult into something real.
 
-- 🔭 I'm currently exploring **TypeScript, React and TSX**.
+- 🔭 I'm currently exploring **TypeScript, React(tsx)**.
 - 🧠 I'm especially interested in **artificial intelligence and AI behaviour**.
 - 🛠️ I enjoy building practical applications that address real-world needs.
 - 🚀 My long-term goal is to **create and grow my own technology company**.
